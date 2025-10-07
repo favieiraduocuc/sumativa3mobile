@@ -1,0 +1,65 @@
+(
+echo # ================================
+echo # .gitignore para Android Studio
+echo # Proyecto Kotlin - Semana 8 (Sumativa)
+echo # ================================
+echo
+echo # Gradle
+echo .gradle/
+echo **/build/
+echo gradle-app.setting
+echo gradle.properties
+echo
+echo # Android Studio / IntelliJ
+echo .idea/
+echo .DS_Store
+echo *.iml
+echo *.ipr
+echo *.iws
+echo
+echo # Archivos locales y de entorno
+echo local.properties
+echo *.log
+echo *.tmp
+echo
+echo # Keystores (no subir claves de firma)
+echo *.jks
+echo *.keystore
+echo key.properties
+echo
+echo # NDK y C++
+echo .cxx/
+echo obj/
+echo
+echo # Capturas y archivos temporales
+echo captures/
+echo *.apk
+echo *.aab
+echo *.dex
+echo *.class
+echo
+echo # Archivos generados y cacheados
+echo *.apk
+echo *.ap_
+echo .externalNativeBuild/
+echo .gradle/
+echo .navigation/
+echo .DS_Store
+echo
+echo # Archivos del sistema
+echo Thumbs.db
+echo desktop.ini
+echo
+echo # Logs
+echo *.log
+echo *.trace
+echo
+echo # Carpetas ocultas de sistema
+echo .vscode/
+echo .idea/
+echo .gitlab/
+echo
+echo # ================================
+echo # Fin del archivo .gitignore
+echo # ================================
+) > .gitignore
